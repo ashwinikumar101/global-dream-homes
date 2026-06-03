@@ -1,25 +1,25 @@
 import { useState, useEffect } from "react";
 
+const images = [
+
+  // Luxury Villa
+  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+
+  // Happy Family Home
+  "https://images.unsplash.com/photo-1560518883-ce09059eeffa",
+
+  // Modern Apartment
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+
+  // Luxury House
+  "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+
+  // Beach House
+  "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d"
+
+];
+
 function BackgroundSlider({ children }) {
-
-  const images = [
-
-    // Luxury Villa
-    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-
-    // Happy Family Home
-    "https://images.unsplash.com/photo-1560518883-ce09059eeffa",
-
-    // Modern Apartment
-    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
-
-    // Luxury House
-    "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
-
-    // Beach House
-    "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d"
-
-  ];
 
   const [currentImage, setCurrentImage] = useState(0);
 
